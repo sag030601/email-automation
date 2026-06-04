@@ -1,4 +1,5 @@
 import { useEffect, useState, useRef } from 'react'
+import { Link } from 'react-router-dom'
 import { createPortal } from 'react-dom'
 import { useCampaigns, type Campaign } from '@/hooks/useCampaigns'
 import { Button } from '@/components/ui/button'
@@ -272,9 +273,11 @@ export function Campaigns() {
             Create and manage your email campaigns
           </p>
         </div>
-        <Button onClick={() => setShowBuilder(true)}>
-          <Plus className="mr-2 h-4 w-4" />
-          New Campaign
+        <Button asChild>
+          <Link to="/campaigns/new">
+            <Plus className="mr-2 h-4 w-4" />
+            New Campaign
+          </Link>
         </Button>
       </div>
 
@@ -320,9 +323,11 @@ export function Campaigns() {
                 : 'Try adjusting your search or filters'}
             </p>
             {campaigns.length === 0 && (
-              <Button onClick={() => setShowBuilder(true)}>
-                <Plus className="mr-2 h-4 w-4" />
-                Create Campaign
+              <Button asChild>
+                <Link to="/campaigns/new">
+                  <Plus className="mr-2 h-4 w-4" />
+                  Create Campaign
+                </Link>
               </Button>
             )}
           </CardContent>

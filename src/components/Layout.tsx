@@ -55,6 +55,7 @@ export function Layout({ children }: LayoutProps) {
   const navItems = [
     { href: '/dashboard', label: 'Dashboard', icon: LayoutDashboard },
     { href: '/campaigns', label: 'Campaigns', icon: Mail },
+    { href: '/contacts', label: 'Contacts', icon: User },
     { href: '/analytics', label: 'Analytics', icon: BarChart3 },
     { href: '/billing', label: 'Billing', icon: CreditCard },
     { href: '/settings', label: 'Settings', icon: Settings },

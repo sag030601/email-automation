@@ -4,6 +4,8 @@ import { Layout } from '@/components/Layout'
 import { LoadingScreen } from '@/components/ui/spinner'
 import { Dashboard } from '@/pages/Dashboard'
 import { Campaigns } from '@/pages/Campaigns'
+import { NewCampaign } from '@/pages/NewCampaign'
+import { Contacts } from '@/pages/Contacts'
 import { Billing } from '@/pages/Billing'
 import { Analytics } from '@/pages/Analytics'
 import { Settings } from '@/pages/Settings'
@@ -70,6 +72,22 @@ function AppRoutes() {
         element={
           <PrivateRoute>
             <Campaigns />
+          </PrivateRoute>
+        }
+      />
+      <Route
+        path="/campaigns/new"
+        element={
+          <PrivateRoute>
+            <NewCampaign />
+          </PrivateRoute>
+        }
+      />
+      <Route
+        path="/contacts"
+        element={
+          <PrivateRoute>
+            <Contacts />
           </PrivateRoute>
         }
       />

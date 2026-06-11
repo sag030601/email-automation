@@ -41,7 +41,7 @@ export function CampaignForm({ campaign, onClose }: CampaignFormProps) {
           name: campaign.name,
           subject: campaign.subject,
           content: campaign.content,
-          recipients: campaign.recipients.join('\n'),
+          recipients: campaign.recipients?.join('\n') ?? '',
           scheduledAt: campaign.scheduledAt
             ? new Date(campaign.scheduledAt).toISOString().slice(0, 16)
             : '',

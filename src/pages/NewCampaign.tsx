@@ -204,7 +204,7 @@ export function NewCampaign({ onClose }: NewCampaignProps) {
 
       <div className="flex flex-wrap gap-2">
         <Button onClick={handleGenerate} disabled={loading || selected.size === 0}>
-          {loading ? 'Generating via Ollama…' : 'Generate emails'}
+          {loading ? 'Generating emails…' : 'Generate emails'}
         </Button>
         {campaignId && okCount > 0 && (
           <Button variant="default" onClick={handleBulkSend} disabled={sending}>
